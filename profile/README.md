@@ -1,0 +1,27 @@
+# Sam Naik | CCS Projects
+
+End-to-end data projects covering ingestion, transformation, data modeling, streaming and reporting on Azure, AWS, Microsoft Fabric and Power BI.
+
+## Projects
+
+| Project | What it does | Built with | In the repo |
+|---|---|---|---|
+| [Hospital Data Pipeline](https://github.com/samnaik-ccs/data-engineering-fabric-hospital-pipeline) | Loads synthetic hospital data incrementally into a star schema, including a 30-day readmission flag | Microsoft Fabric, PySpark, Delta Lake | Notebooks, scripts |
+| [Real-Time Stock Streaming](https://github.com/samnaik-ccs/data-engineering-kafka-stock-streaming) | Streams simulated stock prices to S3 and makes them queryable with SQL within seconds | Kafka, EC2, S3, Glue, Athena | Notebooks |
+| [Tokyo Olympics Pipeline](https://github.com/samnaik-ccs/data-engineering-tokyo-olympics-azure) | Cleans and validates raw Olympics data and serves it through serverless SQL | Azure Databricks, Synapse, ADLS Gen2 | Notebook, SQL |
+| [Azure Sales Pipeline](https://github.com/samnaik-ccs/data-engineering-azure-sales-pipeline) | Builds a sales star schema with seven automated data quality checks | Databricks, Delta Lake, Synapse | Design and key code |
+| [Multi-Source Ingestion](https://github.com/samnaik-ccs/data-engineering-adf-multi-source-ingestion) | Brings CSV, Parquet, JSON, REST API and SQL Server data into one data lake | Azure Data Factory, ADLS Gen2 | Design and validation |
+| [AdventureWorks Sales Report](https://github.com/samnaik-ccs/power-bi-adventureworks-sales-report) | Explains what drives revenue, margin and year-over-year growth | Power BI, DAX, Power Query | Data model, DAX, insights |
+
+All projects use public, sample or synthetic data.
+
+## Skills covered
+
+- **Pipelines:** batch, incremental and streaming loads
+- **Modeling:** medallion architecture, star schemas, surrogate keys
+- **Data quality:** row-count reconciliation, duplicate and orphan-key checks
+- **Reporting:** DAX, time intelligence, interactive dashboards
+
+---
+
+Maintained by **Sam Naik** · [GitHub profile](https://github.com/Sam5796)
