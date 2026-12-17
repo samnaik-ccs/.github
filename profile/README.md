@@ -1,11 +1,12 @@
 # Sam Naik | CCS Projects
 
-End-to-end data projects covering ingestion, transformation, data modeling, streaming, reporting and machine learning on Azure, AWS, Microsoft Fabric, Power BI and Streamlit.
+End-to-end data projects covering ingestion, transformation, data modeling, streaming, reporting, machine learning and generative AI on Azure, AWS, Microsoft Fabric, Power BI and Streamlit.
 
 ## Projects
 
 | Project | What it does | Built with | In the repo |
 |---|---|---|---|
+| [PDF RAG Q&A Assistant](https://github.com/samnaik-ccs/PDF-RAG-QA-Assistant) · [Live demo](https://pdf-rag--question-answer.streamlit.app/) | Answers questions from an uploaded PDF, cites page numbers, and refuses questions the PDF doesn't cover | LangChain, Qdrant, Hugging Face, Groq, Streamlit | App, notebook |
 | [Hospital Data Pipeline](https://github.com/samnaik-ccs/data-engineering-fabric-hospital-pipeline) | Loads synthetic hospital data incrementally into a star schema, including a 30-day readmission flag | Microsoft Fabric, PySpark, Delta Lake | Notebooks, scripts |
 | [Real-Time Stock Streaming](https://github.com/samnaik-ccs/data-engineering-kafka-stock-streaming) | Streams simulated stock prices to S3 and makes them queryable with SQL within seconds | Kafka, EC2, S3, Glue, Athena | Notebooks |
 | [Tokyo Olympics Pipeline](https://github.com/samnaik-ccs/data-engineering-tokyo-olympics-azure) | Cleans and validates raw Olympics data and serves it through serverless SQL | Azure Databricks, Synapse, ADLS Gen2 | Notebook, SQL |
@@ -24,6 +25,7 @@ All projects use public, sample or synthetic data.
 - **Data quality:** row-count reconciliation, duplicate and orphan-key checks
 - **Reporting:** DAX, time intelligence, interactive dashboards
 - **Machine learning:** regression, text classification, deployed Streamlit apps
+- **Generative AI:** retrieval-augmented generation (RAG), vector search, guardrails
 
 ---
 
